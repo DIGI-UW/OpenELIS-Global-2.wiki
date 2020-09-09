@@ -8,7 +8,7 @@ Only some tables support being "profiled". These tables are currently:
 When a table is profiled, all the entities you wish to have must already exist in the database. The action that is done through these urls is simply activating all entities that match the provided input and deactivating all others. This action can currently only be done by the admin user.
 
 # Applying Organization Profiles
-URL: https://server-address/OpenELIS-Global/Profile/Organization
+URL: `https://{server-address}/OpenELIS-Global/Profile/Organization`
 Steps: 
 1. Compile a comma or new line delimited list of all organizations that are to be/stay activated (must match the current name exactly as specified in the "name" column in clinlims.organization)
 2. Save file as a csv
@@ -16,7 +16,7 @@ Steps:
 4. Confirm that only your organizations are activated
 
 # Applying Test Profiles 
-URL: https://server-address/OpenELIS-Global/Profile/Test
+URL: `https://{server-address}/OpenELIS-Global/Profile/Test`
 Steps: 
 1. Compile a comma or new line delimited list of all tests that are to be/stay activated (can match either the french or english value of the name, but must be exact)
 2. Save file as a csv
