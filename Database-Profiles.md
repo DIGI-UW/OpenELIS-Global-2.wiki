@@ -9,6 +9,7 @@ When a table is profiled, all the entities you wish to have must already exist i
 
 # Applying Organization Profiles
 URL: `https://{server-address}/OpenELIS-Global/Profile/Organization`
+
 Steps: 
 1. Compile a comma or new line delimited list of all organizations that are to be/stay activated (must match the current name exactly as specified in the "name" column in clinlims.organization)
 2. Save file as a csv
@@ -17,6 +18,7 @@ Steps:
 
 # Applying Test Profiles 
 URL: `https://{server-address}/OpenELIS-Global/Profile/Test`
+
 Steps: 
 1. Compile a comma or new line delimited list of all tests that are to be/stay activated (can match either the french or english value of the name, but must be exact)
 2. Save file as a csv
