@@ -1,1 +1,0 @@
-Our fhir endpoint is currently a modified version of [hapi-fhir-jpaserver](https://github.com/hapifhir/hapi-fhir-jpaserver-starter). Additional documentation fordevelopment using this endpoint can be found on their github page and [here](https://hapifhir.io/hapi-fhir/docs/server_jpa/introduction.html) 
