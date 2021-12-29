@@ -6,13 +6,13 @@ The following instructions will require the user have ssh access to the server r
 OE mounts log files in 2 locations on the system: `/var/lib/openelis-global/logs/` and `/var/lib/openelis-global/tomcatLogs/` If the files here are getting large, the cleanup script is not successfully deleting them. Ensure that `/var/lib/openelis-global/lib/logCleanup.sh` can be run. The thresholds within `/var/lib/openelis-global/lib/logCleanup.sh` can also be modified.
 
 ## Check docker daemon logging
-Docker also manages its own log files. Ensure that the docker daemon is configured with reasonable constraints upon logging. It is recommended to use 'local' logging for docker. Instructions for configuring the docker daemon  with this form of logging are located [here](https://docs.docker.com/config/containers/logging/local/) 
+Docker containers also retain log files. The `docker-compose.yml` should have logging configured so that log files don't grow too large. If this isn't working, or if you are using an older version of OE (introduced v2.5.3.3), then ensure that the docker daemon is configured with reasonable constraints upon logging. It is recommended to use 'local' logging for docker. Instructions for configuring the docker daemon  with this form of logging are located [here](https://docs.docker.com/config/containers/logging/local/) 
 
 Ensure you: 
-* restart the docker service after configuring 
-* recreate the docker containers by bringing them down and then back up again (`sudo docker-compose down`, `sudo docker-compose up -d`)
+* restart the docker service after configuring (`sudo system docker restart`)
+* recreate the docker containers by bringing them down and then back up again (in the same directory as the installer: `sudo docker-compose down`, `sudo docker-compose up -d`)
 
-A suggested configuration file is below, which will keep log files below 1GB.
+A suggested configuration file is below, which will keep log files below 1GB. This should be added to, or created at `/var/lib/docker/daemon.json`.
 
 ```
 {
