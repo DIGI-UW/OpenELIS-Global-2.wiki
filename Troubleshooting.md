@@ -1,3 +1,23 @@
+# Disk Space Running Out
+System monitoring applications should be installed alongside OE so that disk space shortages can be discovered ahead of time. When a disk is near full, the following solutions may be able to help.
+
+## Check mounted log files
+The following instructions will require the user have ssh access to the server running OE
+OE mounts log files in 2 locations on the system: `/var/lib/openelis-global/logs/` and `/var/lib/openelis-global/tomcatLogs/` If the files here are getting large, the cleanup script is not successfully deleting them. Ensure that `/var/lib/openelis-global/lib/logCleanup.sh` can be run. The thresholds within `/var/lib/openelis-global/lib/logCleanup.sh` can also be modified.
+
+## Check docker daemon logging
+Docker also manages its own log files. Ensure that the docker daemon is configured with reasonable constraints upon logging. It is recommended to use 'local' logging for docker. Instructions for configuring the docker daemon  with this form of logging are located [here](https://docs.docker.com/config/containers/logging/local/) ensure you: restart the docker service after configuring, and recreate the docker container by bringing it down and then back up again. A suggested configuration file is below, which will keep log files below 1GB.
+
+```
+{
+  "log-driver": "local",
+  "log-opts": {
+    "max-size": "20m",
+    "max-file": "50"
+  }
+}
+```
+
 # Infohighway
 If the connection to the infohighway appears to not be working, use the following steps to ensure that you can bring it back up again
 
