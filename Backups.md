@@ -8,8 +8,10 @@ A logical backup is an `.sql` file listing all the instructions that need to be 
 ### Restoring a logical backup created during upgrade
 It is best practice to ensure that your backup works in a non-production environment db BEFORE you delete the current database. proceed with caution so data is not lost.
 
-1. `psql -h localhost -p 5432 -U admin -d clinlims -c 'DROP DATABASE clinlims;CREATE DATABASE clinlims;ALTER DATABASE clinlims OWNER TO clinlims;'`
-1. replace file name `psql -h localhost -p 5432 -U admin -d clinlims < ./rollback/<backup-name.sql>`
+1. `sudo docker kill openelisglobal-webapp external-fhir-api`
+1. replace file name `sudo docker cp ./rollback/<backup-name.sql> openelisglobal-database:backup.sql`
+1.  `sudo docker exec openelisglobal-database psql -U admin -d postgres  -f backup.sql`
+1. `sudo docker-compose up -d`
 
 ## Physical backups
 A physical backup is a copy of all the database files in the structure that they are found on disk. It is not recommended to use them when migrating database versions as  the file structure is likely to change between versions.
@@ -19,7 +21,6 @@ previous state is preserved in `/var/lib/openelis-global/data-old/` in case rest
 
 1. `sudo docker kill openelisglobal-database`
 1. `sudo mv /var/lib/openelis-global/data/ /var/lib/openelis-global/data-old/`
-1. `sudo mkdir /var/lib/openelis-global/data`
 1. replace directory name `sudo cp -r ./rollback/<backup-directory-name> /var/lib/openelis-global/data/`
 1. `sudo docker start openelisglobal-database`
 
