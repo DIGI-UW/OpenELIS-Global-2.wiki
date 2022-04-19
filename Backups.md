@@ -24,6 +24,6 @@ previous state is preserved in `/var/lib/openelis-global/data-old/` in case rest
 1. replace directory name `sudo cp -r ./rollback/<backup-directory-name> /var/lib/openelis-global/data/`
 1. `sudo docker start openelisglobal-database`
 
-#Continuous Backups
-TODO
+# Continuous Backups
+Currently backups are being handled by a [script](https://github.com/I-TECH-UW/OpenELIS-Global-2/blob/develop/install/installerTemplate/linux/templates/DatabaseBackup.pl) that takes a logical backup periodically and copies them offsite. This script must be configured to have a destination. This script will be getting replaced in 2.7 to use physical backups with continuous WAL archiving that are similarly copied offsite (for reading on logical backups vs physical backups here is a good [intro](https://dev.to/supabase/til-postgres-logical-vs-physical-backups-218b). This will still require configuration to choose an offsite location. It is recommended for organizations to look at the backup mechanism/files and test the recovery process regularly. If the supplied system isn't considered robust enough for an organization (hot standby required, point in time recovery required, automatic failover, 0 data loss, etc.) it is recommended to configure a separate backup system to ensure it meets organization requirements. In particular, [barman](https://pgbarman.org/) is recommended for managing backups.
 
