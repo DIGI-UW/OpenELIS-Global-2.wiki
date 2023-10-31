@@ -5,24 +5,26 @@
 
 If you are new to **OpenELIS**, we recommend starting with our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
 
-# GSoC 2023 Program Administrators
+
+
+## GSoC 2024 Program Administrators
 1. Mutesasira Moses 
 1. Casey Iiams-Hauser 
 
-# Selected Projects for GSoC 2024
+## Selected Projects for GSoC 2024
   |Project Name|Project Rating|Project Description|Required Skills |Selected Contributor | Mentors|
   |--|--|--|--|--|--|
   |Improve Responsiveness for OpenELIS3| Medium |Making OE3 Resposnsive|React , Typescript , Javascript| `TBD`| Mutesasira Moses|
   |Improve OpenELIS Search Operations|Medium| Integrate a Search Engine library for OpenELIS Search |Java , Spring |`TBD`| `TBD`|
   |Improve Integration Tests Coverage | 
   |Improve E2E Tests Coverage|  
-# Program Timeline
+## Program Timeline
  * ✅  GSoC 2024 preparations
 
-# Guidelines
-## Student's guidelines
+## Guidelines
+### Student's guidelines
 * [GSoC - Guidelines for Students](https://github.com/I-TECH-UW/OpenELIS-Global-2/wiki/GSoC-%E2%80%90-Guidelines-for-Students)
 * GSoC - Proposal Guidelines
-## Mentor's guidelines
+### Mentor's guidelines
 * GSoC - Guidelines for Mentors
 
