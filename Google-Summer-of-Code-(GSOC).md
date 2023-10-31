@@ -18,10 +18,7 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
   |Improve E2E Tests Coverage|  
 # Program Timeline
  * ✅  GSoC 2024 preparations
-```diff
-++ *this will be highlighted in green*
--- this will be highlighted in red
-```
+
 # Guidelines
 ## Student's guidelines
 * GSoC - Guidelines for Students
