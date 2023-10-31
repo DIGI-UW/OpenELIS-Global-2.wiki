@@ -1,1 +1,0 @@
-GSOC SIDE BAR
