@@ -27,7 +27,7 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
 ## Program Timeline
    |Date| Status| Activity|
    |--|--|--|
-   | | ✅ | GSoC 2024 preparations|
+   |x | ✅ | GSoC 2024 preparations|
 
   | | ⌛  |Mentoring organizations can begin submitting applications to Google |
 
