@@ -29,7 +29,7 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
    |--|--|--|
    |x | ✅ | GSoC 2024 preparations|
 
-  | | ⌛  |Mentoring organizations can begin submitting applications to Google |
+  |a | ⌛  |Mentoring organizations can begin submitting applications to Google |
 
   | | ⌛  | Mentoring organization application deadline |
 
