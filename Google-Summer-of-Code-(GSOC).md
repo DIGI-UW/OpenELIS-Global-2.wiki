@@ -28,7 +28,7 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
    |Date| Status| Activity|
    |--|--|--|
   | | ✅ | GSoC 2024 preparations |
-  | | ⌛ | Mentoring organizations can begin submitting applications to Google |
+  | z| ⌛ | Mentoring organizations can begin submitting applications to Google |
   | | ⌛  | Mentoring organization application deadline |
   | | ⌛  | List of accepted mentoring organizations announced |
   | | ⌛  | March 19: Potential GSoC contributors discuss application ideas with mentoring organizations |
