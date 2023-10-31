@@ -8,14 +8,28 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 |[After GSoC](#after-gsoc)|
 
 ## Before the Application
- 1. Become familiar with *OpenELIS*
+ 1. Sign In into [OpenELIS](https://talk.openelis-global.org/) and Get an ID 
+ 1. Introduce yourself on OpenELIS Talk
+ 1. Become familiar with **OpenELIS**
    See our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
+ 1. Review project ideas & ask questions [here ](https://github.com/I-TECH-UW/OpenELIS-Global-2/wiki/Google-Summer-of-Code-(GSOC)#selected-projects-for-gsoc-2024)
+1.Work on Introductory Tasks to get Familiar with the Project 
 
-  
 
 ## After being accepted
+1. Set up a blog for your Project on OpenELIS Talk where you will be posting Updates weekly
+1.Contact your mentor immediately. Make a plan to communicate with them regularly.
+1.Review any GitHub issues related to your project 
+1. Prepare a detailed project plan together with your mentor.
 
 ## During the coding period
+1. Complete a short required "progress report" each week so we can make sure things are on track and there are no problems with your project. Contact organization admins any time if you have concerns about working with your mentor(s).
+1. Write at least one blog post every week to help stay on schedule and to share your work publicly.
+1. Commit early. Commit often. This is an important value in our open source community 
+1. Prepare mid-term & final project presentation videos about your project's status, progress, and any questions you have for the community.
 
 ## After GSoC
+1. Write a final blog post summarizing your overall experience! If you like, talk to the org admins for consideration to cross-post this article to the Google Open Source Blog.
+1. Stay involved with your project or other projects as your schedule permits! There is always plenty of development work needed for OpenELIS volunteers like you.
+1.
 
