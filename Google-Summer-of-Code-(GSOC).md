@@ -17,6 +17,7 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
   |Improve Integration Tests Coverage | 
   |Improve E2E Tests Coverage|  
 # Program Timeline
+ * <span style="background-color: #27ae60; color: white; padding: 5px;">Completed</span> GSoC 2024 preparations
 `TBD`
 # Guidelines
 ## Student's guidelines
