@@ -1,1 +1,0 @@
-OpenELIS GSOC 2024
