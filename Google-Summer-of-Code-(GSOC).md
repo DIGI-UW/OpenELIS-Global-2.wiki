@@ -7,10 +7,10 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
 
 ||Page Outline |
 |--|--|
-  |1.|[GSoC 2024 Program Administrators](#gsoc-2024-program-administrators)|
-  |1.| [Selected Projects for GSoC 2024](#selected-projects-for-gsoc-2024)|
-  |1. |[Program Timeline](#program-timeline)|
-  |1. |[Guidelines](#guidelines)|
+  |1|[GSoC 2024 Program Administrators](#gsoc-2024-program-administrators)|
+  |2| [Selected Projects for GSoC 2024](#selected-projects-for-gsoc-2024)|
+  |3 |[Program Timeline](#program-timeline)|
+  |4 |[Guidelines](#guidelines)|
 
 
 ## GSoC 2024 Program Administrators
