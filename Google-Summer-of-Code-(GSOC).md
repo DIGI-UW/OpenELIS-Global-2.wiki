@@ -5,6 +5,12 @@
 
 If you are new to **OpenELIS**, we recommend starting with our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
 
+##Page Outline 
+  * [GSoC 2024 Program Administrators](#gsoc-2024-program-administrators)
+  * [Selected Projects for GSoC 2024](#selected-projects-for-gsoc-2024)
+  * [Program Timeline](#program-timeline)
+  * [Program Timeline](#program-timeline)
+  * [Guidelines](##guidelines)
 
 
 ## GSoC 2024 Program Administrators
