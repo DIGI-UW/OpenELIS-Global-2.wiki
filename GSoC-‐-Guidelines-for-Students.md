@@ -24,7 +24,7 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 ## After being accepted
 1. Set up a blog for your Project on OpenELIS Talk where you will be posting Updates weekly
 1.Contact your mentor immediately. Make a plan to communicate with them regularly.
-1.Review any GitHub issues related to your project 
+1.Review any [Issues ](https://github.com/orgs/I-TECH-UW/projects/3) related to your project 
 1. Prepare a detailed project plan together with your mentor.
 
 ## During the coding period
