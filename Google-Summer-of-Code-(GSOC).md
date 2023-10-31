@@ -19,7 +19,7 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
 # Program Timeline
  * ✅  GSoC 2024 preparations
 ```diff
-+ this will be highlighted in green
++2 this will be highlighted in green
 - this will be highlighted in red
 ```
 # Guidelines
