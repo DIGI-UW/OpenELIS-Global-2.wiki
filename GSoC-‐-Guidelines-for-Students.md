@@ -8,6 +8,10 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 |[After GSoC](#after-gsoc)|
 
 ## Before the Application
+ 1. Become familiar with *OpenELIS*
+   See our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
+
+  
 
 ## After being accepted
 
