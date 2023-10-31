@@ -5,16 +5,16 @@
 
 If you are new to **OpenELIS**, we recommend starting with our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
 
-#GSoC 2023 Program Administrators
+# GSoC 2023 Program Administrators
 
-#Selected Projects for GSoC 2024
+# Selected Projects for GSoC 2024
 `TBD`
-#Program Timeline
+# Program Timeline
 `TBD`
-#Guidelines
-##Student's guidelines
+# Guidelines
+## Student's guidelines
 * GSoC - Guidelines for Students
 * GSoC - Proposal Guidelines
-##Mentor's guidelines
+## Mentor's guidelines
 * GSoC - Guidelines for Mentors
 
