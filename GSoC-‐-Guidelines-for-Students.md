@@ -9,7 +9,7 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 |[After GSoC](#after-gsoc)|
 
 ## Before the Application
- 1. Sign In into [OpenELIS](https://talk.openelis-global.org/) and Get an ID 
+ 1. Sign Up at [OpenELIS Talk](https://talk.openelis-global.org/) and get an ID 
  1. Introduce yourself on OpenELIS Talk
  1. Become familiar with **OpenELIS**
    See our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
