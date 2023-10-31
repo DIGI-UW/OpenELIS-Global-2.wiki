@@ -27,8 +27,8 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
 ## Program Timeline
    |Date| Status| Activity|
    |--|--|--|
-   | | ✅ | GSoC 2024 preparations|
-  |  | ⌛  |Mentoring organizations can begin submitting applications to Google |
+  | | ✅ | GSoC 2024 preparations |
+  | | ⌛ | Mentoring organizations can begin submitting applications to Google |
   | | ⌛  | Mentoring organization application deadline |
   | | ⌛  | List of accepted mentoring organizations announced |
   | | ⌛  | March 19: Potential GSoC contributors discuss application ideas with mentoring organizations |
@@ -42,8 +42,8 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
   | | ⌛  | Coding Period for Advanced project |
   | | ⌛  | Mentors and GSoC contributors can begin submitting midterm evaluations |
   | | ⌛  | Midterm evaluation deadline (standard coding period) |
-  | | ⌛  |  Work Period | GSoC contributors work on their project with guidance from Mentors |
-  | | ⌛  | Final week | GSoC contributors submit their final work product and their final mentor evaluation (coding period) |
+  | | ⌛  |  Work Period . GSoC contributors work on their project with guidance from Mentors |
+  | | ⌛  | Final week . GSoC contributors submit their final work product and their final mentor evaluation (coding period) |
   | | ⌛  | Mentors submit final GSoC contributor evaluations (standard coding period) for medium size project. |
   | | ⌛  | Initial results of Google Summer of Code 2023 announced |
   | | ⌛  | GSoC contributors with extended timelines continue coding |
