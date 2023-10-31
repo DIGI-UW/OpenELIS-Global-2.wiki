@@ -16,6 +16,7 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
 ## GSoC 2024 Program Administrators
 1. Mutesasira Moses 
 1. Casey Iiams-Hauser 
+1. Herbert Yiga
 
 ## Selected Projects for GSoC 2024
   |Project Name|Project Rating|Project Description|Required Skills |Selected Contributor | Mentors|
