@@ -6,6 +6,8 @@
 If you are new to **OpenELIS**, we recommend starting with our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
 
 # GSoC 2023 Program Administrators
+1. Mutesasira Moses 
+1. Casey Iiams-Hauser 
 
 # Selected Projects for GSoC 2024
   |Project Name|Project Rating|Project Description|Required Skills |Selected Contributor | Mentors|
