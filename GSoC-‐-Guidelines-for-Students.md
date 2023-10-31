@@ -17,8 +17,8 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 1. Work on [Introductory Issues](https://github.com/orgs/I-TECH-UW/projects/6) to get Familiar with the Project 
 
 ## Proposal Template 
- 1. Use this [GSOC Template](https://docs.google.com/document/d/1nPcu-UMaibHuASPU6sLnG18sf0ZRoh0fEjzeGZvHcYQ/edit#heading=h.3tq62aycf5sk) to create your Application and Proposal write up. 
- 1.Complete all the mandatory Fields for your application to be accepted
+ 1. Use this [GSOC Template](https://docs.google.com/document/d/1nPcu-UMaibHuASPU6sLnG18sf0ZRoh0fEjzeGZvHcYQ/edit#heading=h.3tq62aycf5sk) to create your Application and Proposal write up.  
+ 1. Complete all the mandatory Fields for your application to be accepted
  1. Submit your application through Google’s website. See Google's GSOC Get Started page here: https://summerofcode.withgoogle.com/get-started/
 
 ## After being accepted
