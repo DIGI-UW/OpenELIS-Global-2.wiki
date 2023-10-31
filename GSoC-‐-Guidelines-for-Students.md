@@ -3,6 +3,7 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 |Page OutLine|
 |--|
 |[Before the Application](#before-the-application)|
+|[Proposal Template](#proposal-template)|
 |[After being accepted](#after-being-accepted)|
 |[During the coding period](#during-the-coding-period)|
 |[After GSoC](#after-gsoc)|
@@ -15,6 +16,9 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
  1. Review project ideas & ask questions [here ](https://github.com/I-TECH-UW/OpenELIS-Global-2/wiki/Google-Summer-of-Code-(GSOC)#selected-projects-for-gsoc-2024)
 1.Work on Introductory Tasks to get Familiar with the Project 
 
+## Proposal Template 
+ You Must use this template for your Application and Proposal write up.
+[GSOC Template](https://docs.google.com/document/d/1nPcu-UMaibHuASPU6sLnG18sf0ZRoh0fEjzeGZvHcYQ/edit#heading=h.3tq62aycf5sk)
 
 ## After being accepted
 1. Set up a blog for your Project on OpenELIS Talk where you will be posting Updates weekly
