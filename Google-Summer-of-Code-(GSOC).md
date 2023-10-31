@@ -8,7 +8,10 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
 # GSoC 2023 Program Administrators
 
 # Selected Projects for GSoC 2024
-`TBD`
+  |Project Name|Project Rating|About The Project |Required Skills |Selected Contributor | Mentors|
+  |--|--|--|--|--|--|
+  |Responsivenes and Tablet Based| Medium |Making OE3 Resposnsive|React , Typescript , Javascript| `TBD`| Mutesasira Moses|
+  
 # Program Timeline
 `TBD`
 # Guidelines
