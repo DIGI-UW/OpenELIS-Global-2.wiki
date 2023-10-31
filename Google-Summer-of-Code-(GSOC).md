@@ -12,8 +12,8 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
 # Selected Projects for GSoC 2024
   |Project Name|Project Rating|Project Description|Required Skills |Selected Contributor | Mentors|
   |--|--|--|--|--|--|
-  |Improve Responsivenes for OpenELIS3| Medium |Making OE3 Resposnsive|React , Typescript , Javascript| `TBD`| Mutesasira Moses|
-  |Imporving OpenELIS Search|Medium| Integrate a Search Engine library for OpenELIS Search |Java , Spring |`TBD`| `TBD`|
+  |Improve Responsiveness for OpenELIS3| Medium |Making OE3 Resposnsive|React , Typescript , Javascript| `TBD`| Mutesasira Moses|
+  |Improve OpenELIS Search Operations|Medium| Integrate a Search Engine library for OpenELIS Search |Java , Spring |`TBD`| `TBD`|
   |Improve Integration Tests Coverage | 
   |Improve E2E Tests Coverage|  
 # Program Timeline
