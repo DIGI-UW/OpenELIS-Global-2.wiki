@@ -36,5 +36,5 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 ## After GSoC
 1. Write a final blog post summarizing your overall experience! If you like, talk to the org admins for consideration to cross-post this article to the Google Open Source Blog.
 1. Stay involved with your project or other projects as your schedule permits! There is always plenty of development work needed for OpenELIS volunteers like you.
-1.
+
 
