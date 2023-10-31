@@ -13,8 +13,8 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
  1. Introduce yourself on OpenELIS Talk
  1. Become familiar with **OpenELIS**
    See our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
- 1. Review project ideas & ask questions [here ](https://github.com/I-TECH-UW/OpenELIS-Global-2/wiki/Google-Summer-of-Code-(GSOC)#selected-projects-for-gsoc-2024)
-1.Work on [Introductory Issues](https://github.com/orgs/I-TECH-UW/projects/6) to get Familiar with the Project 
+ 1. Review project ideas & ask questions [here ](https://github.com/I-TECH-UW/OpenELIS-Global-2/wiki/Google-Summer-of-Code-(GSOC)#selected-projects-for-gsoc-2024) 
+1. Work on [Introductory Issues](https://github.com/orgs/I-TECH-UW/projects/6) to get Familiar with the Project 
 
 ## Proposal Template 
  1. Use this [GSOC Template](https://docs.google.com/document/d/1nPcu-UMaibHuASPU6sLnG18sf0ZRoh0fEjzeGZvHcYQ/edit#heading=h.3tq62aycf5sk) to create your Application and Proposal write up. 
@@ -23,7 +23,7 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 
 ## After being accepted
 1. Set up a blog for your Project on OpenELIS Talk where you will be posting Updates weekly
-1.Contact your mentor immediately. Make a plan to communicate with them regularly.
+1. Contact your mentor immediately. Make a plan to communicate with them regularly. 
 1. Review any [Issues ](https://github.com/orgs/I-TECH-UW/projects/3) related to your project 
 1. Prepare a detailed project plan together with your mentor.
 
