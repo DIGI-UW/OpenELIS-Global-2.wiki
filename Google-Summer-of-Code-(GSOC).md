@@ -21,7 +21,7 @@ If you are new to **OpenELIS**, we recommend starting with our [Installation](ht
 
 # Guidelines
 ## Student's guidelines
-* GSoC - Guidelines for Students
+* [GSoC - Guidelines for Students](wiki/GSoC-‐-Guidelines-for-Students)
 * GSoC - Proposal Guidelines
 ## Mentor's guidelines
 * GSoC - Guidelines for Mentors
