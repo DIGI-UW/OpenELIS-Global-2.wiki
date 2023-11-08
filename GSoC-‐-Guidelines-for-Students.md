@@ -10,7 +10,7 @@ Welcome! Are you interested in working on a Google Summer of Code project with *
 
 ## Before the Application
  1. Sign Up at [OpenELIS Talk](https://talk.openelis-global.org/) and get an ID 
- 1. Introduce yourself on OpenELIS Talk on the on the [community introduction page](https://talk.openelis-global.org/t/welcome-please-introduce-yourself/155/8)
+ 1. Introduce yourself on OpenELIS Talk on the [community introduction page](https://talk.openelis-global.org/t/welcome-please-introduce-yourself/155/8)
  1. Become familiar with **OpenELIS**
    See our [Installation](https://docs.openelis-global.org/en/latest/install/) and [Developer](https://docs.openelis-global.org/en/latest/dev_setup/) Instructions
  1. Review project ideas & ask questions [here ](https://github.com/I-TECH-UW/OpenELIS-Global-2/wiki/Google-Summer-of-Code-(GSOC)#selected-projects-for-gsoc-2024) 
